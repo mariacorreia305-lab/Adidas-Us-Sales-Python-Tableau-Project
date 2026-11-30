@@ -82,3 +82,8 @@ Dashboard Preview:
 https://public.tableau.com/app/profile/jennifer.correia8293/viz/MariaCorreia-AdidasUsSalesAnalysisProject/AdidasUsSalesAnalysis
 <img width="1082" height="690" alt="image" src="https://github.com/user-attachments/assets/70d82bea-d8d0-4686-97f6-e77a178ea8f9" />
 
+##Author
+Maria Correia
+Aspiring Data Analyst with a focus on Python, data visualization, and business analytics.
+LinkedIn: www.linkedin.com/in/maria-correia-4a1428339
+
