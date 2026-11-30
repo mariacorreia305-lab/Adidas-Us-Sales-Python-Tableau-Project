@@ -72,13 +72,13 @@ Some transactions generated operating profits close to $40,000, suggesting the p
 
 ## Tableau Dashboard
 The dashboard was created in Tableau to provide an interactive view of:
-Product Category Performance
-State Profitability
-Monthly Sales Trends
-Sales Method Comparison
-Retailer Efficiency
-Product Category Dependency by State
-Dashboard Preview
+Product Category Performance,
+State Profitability,
+Monthly Sales Trends,
+Sales Method Comparison,
+Retailer Efficiency,
+Product Category Dependency by State;
+Dashboard Preview:
 https://public.tableau.com/app/profile/jennifer.correia8293/viz/MariaCorreia-AdidasUsSalesAnalysisProject/AdidasUsSalesAnalysis
 <img width="1082" height="690" alt="image" src="https://github.com/user-attachments/assets/70d82bea-d8d0-4686-97f6-e77a178ea8f9" />
 
